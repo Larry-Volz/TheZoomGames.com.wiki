@@ -4,7 +4,7 @@
 
 function | comment
 --- | ---
-selectors() | return an array about games button selectors.
+selectors() | return a string about games button selectors.
 zoomflagCheck() | This is unfinished or unnecessary.
 xhrData() | create a `new FormData()` and put data in it.
 getAccessToken() | open a new window to get access token.
