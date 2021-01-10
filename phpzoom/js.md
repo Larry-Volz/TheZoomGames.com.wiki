@@ -15,19 +15,21 @@ genIframe() | create iframe.
 appendIframe() | append iframe to `document.getElementsByClassName('gamePanel')[0]`.
 serialize() | Data format conversion.
 changeGamePanelStyle() | change `div.gamePanel` css style.
-createDialog() | create dialog.
+createDialog() | create dialog modal to sign in to start of game.  Can adjust for individual sign-ins.
 removeDialog() | remove dialog.
 changeLang() | when user change language.
 renderLangs() | render languages to the page.
 queryLangs() | query languages from backend API.
 startZoom() | start Zoom get zoom configuration from backend.
-lunchMeeting() | zoom configuration is ok and lunch meeting.
+lunchMeeting() | zoom configuration is ok and lunch meeting. (mispelled launchmeeting - but left it because it's kinda fun :)
 shareLink() | create and append share button to the page.
 copyToClipboard(text) | copy text to clipboard.
 parseQuery() | parse url parameter.
 beforeStart() | call before start to handle some user want join a game.
 
-
+*NOTES: 
+- event listener script for start button around 172/185 right before startZoom method.
+- notice absolute addresses at 21 for languages.  Need to update if migrated to another URL/app.
 
 ## /zoom/public/js/meeting.js
 
